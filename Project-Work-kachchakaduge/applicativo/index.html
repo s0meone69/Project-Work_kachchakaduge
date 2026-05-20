@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prenotazione - Da Marco</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #faf8f5;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .card {
+      background: #fff;
+      border: 1px solid #e5e0d8;
+      border-radius: 8px;
+      padding: 40px;
+      width: 100%;
+      max-width: 480px;
+      box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+    }
+
+    h1 {
+      font-family: Georgia, serif;
+      font-size: 1.6rem;
+      font-style: italic;
+      margin-bottom: 6px;
+      color: #1a1a1a;
+    }
+
+    .subtitle {
+      font-size: 0.85rem;
+      color: #888;
+      margin-bottom: 28px;
+    }
+
+    label {
+      display: block;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #555;
+      margin-bottom: 6px;
+      margin-top: 18px;
+    }
+
+    input {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1px solid #d5d0c8;
+      border-radius: 4px;
+      font-size: 0.95rem;
+      background: #faf8f5;
+      color: #1a1a1a;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    input:focus {
+      border-color: #c8842a;
+      background: #fff;
+    }
+
+    button {
+      width: 100%;
+      margin-top: 28px;
+      padding: 14px;
+      background: #c8842a;
+      color: #fff;
+      border: none;
+      border-radius: 4px;
+      font-size: 1rem;
+      cursor: pointer;
+      letter-spacing: 0.5px;
+    }
+
+    button:hover { background: #a06820; }
+
+    #messaggio {
+      margin-top: 20px;
+      padding: 14px;
+      border-radius: 4px;
+      font-size: 0.9rem;
+      display: none;
+      line-height: 1.5;
+    }
+
+    #messaggio.successo {
+      background: #eaf7ea;
+      border: 1px solid #7bc67b;
+      color: #2d6a2d;
+    }
+
+    #messaggio.errore {
+      background: #fdecea;
+      border: 1px solid #e57373;
+      color: #a32020;
+    }
+
+    .back-link {
+      margin-top: 18px;
+      text-align: center;
+    }
+
+    .back-link a {
+      font-size: 0.8rem;
+      color: #888;
+      text-decoration: none;
+    }
+
+    .back-link a:hover { color: #333; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Prenota un Tavolo</h1>
+    <p class="subtitle">Ristorante Da Marco - disponibile dalle 19:00 alle 23:00</p>
+
+    <label for="nome">Nome cliente</label>
+    <input type="text" id="nome" placeholder="Es. Mario Rossi">
+
+    <label for="persone">Numero di persone</label>
+    <input type="number" id="persone" placeholder="Es. 2" min="1" max="20">
+
+    <label for="orario">Orario della prenotazione</label>
+    <input type="time" id="orario">
+
+    <button onclick="prenota()">Conferma Prenotazione</button>
+
+    <div id="messaggio"></div>
+
+    <div class="back-link">
+      <a href="../sito/prenotazione.html">← Torna al sito</a>
+    </div>
+  </div>
+
+  <script src="prenotazione.js"></script>
+</body>
+</html>

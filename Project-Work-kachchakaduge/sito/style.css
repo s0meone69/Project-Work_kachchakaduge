@@ -1,0 +1,312 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fff;
+  color: #222;
+}
+
+/* ── NAV ── */
+nav {
+  background: #1a1a1a;
+  color: #fff;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 1.3rem;
+  font-style: italic;
+  font-family: Georgia, serif;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+}
+
+nav a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+nav a:hover {
+  color: #fff;
+}
+
+/* Hamburger button – hidden on desktop */
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.nav-toggle span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: #ccc;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* Animated X when open */
+.nav-toggle.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.nav-toggle.open span:nth-child(2) { opacity: 0; }
+.nav-toggle.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+/* ── HERO ── */
+.hero {
+  background: #2c2c2c;
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-family: Georgia, serif;
+  font-size: 2.4rem;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  color: #aaa;
+  margin-bottom: 24px;
+}
+
+.hero a {
+  display: inline-block;
+  background: #c8842a;
+  color: #fff;
+  padding: 12px 28px;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.hero a:hover {
+  background: #a06820;
+}
+
+/* ── PAGE HEADER ── */
+.page-header {
+  background: #f4f4f4;
+  padding: 32px 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+.page-header h1 {
+  font-family: Georgia, serif;
+  font-size: 1.8rem;
+}
+
+/* ── SECTION ── */
+.section {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 0 20px;
+  line-height: 1.7;
+}
+
+.section p {
+  margin-bottom: 14px;
+}
+
+/* ── MENU GRID ── */
+.menu-grid {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.menu-grid h3 {
+  font-family: Georgia, serif;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 6px;
+  margin-bottom: 12px;
+}
+
+.voce {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 0.9rem;
+}
+
+/* ── CONTACTS TABLE ── */
+.contatti-table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.contatti-table td {
+  padding: 10px 14px;
+  border-bottom: 1px solid #eee;
+  font-size: 0.9rem;
+}
+
+.contatti-table td:first-child {
+  font-weight: bold;
+  width: 120px;
+  color: #555;
+  white-space: nowrap;
+}
+
+/* ── BUTTON ── */
+.btn {
+  display: inline-block;
+  background: #c8842a;
+  color: #fff;
+  padding: 12px 26px;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.btn:hover {
+  background: #a06820;
+}
+
+/* ── FOOTER ── */
+footer {
+  text-align: center;
+  padding: 24px 16px;
+  background: #1a1a1a;
+  color: #888;
+  font-size: 0.8rem;
+  margin-top: 60px;
+}
+
+/* ════════════════════════════════════════
+   TABLET  (≤ 768px)
+   ════════════════════════════════════════ */
+@media (max-width: 768px) {
+  /* Nav: hamburger */
+  .nav-toggle {
+    display: flex;
+  }
+
+  nav ul {
+    display: none;
+    flex-direction: column;
+    gap: 0;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #1a1a1a;
+    padding: 8px 0;
+    border-top: 1px solid #333;
+  }
+
+  nav ul.open {
+    display: flex;
+  }
+
+  nav ul li a {
+    display: block;
+    padding: 12px 20px;
+    font-size: 1rem;
+    border-bottom: 1px solid #2a2a2a;
+  }
+
+  /* Hero */
+  .hero {
+    padding: 60px 20px;
+  }
+
+  .hero h1 {
+    font-size: 1.9rem;
+  }
+
+  /* Menu: single column on tablet */
+  .menu-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  /* Contacts table: stack on very small tablets */
+  .contatti-table td:first-child {
+    width: 100px;
+  }
+}
+
+/* ════════════════════════════════════════
+   MOBILE  (≤ 480px)
+   ════════════════════════════════════════ */
+@media (max-width: 480px) {
+  .hero {
+    padding: 48px 16px;
+  }
+
+  .hero h1 {
+    font-size: 1.6rem;
+  }
+
+  .page-header {
+    padding: 24px 16px;
+  }
+
+  .page-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .section {
+    margin: 28px auto;
+  }
+
+  /* Contacts table: stack label above value */
+  .contatti-table,
+  .contatti-table tbody,
+  .contatti-table tr,
+  .contatti-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .contatti-table tr {
+    margin-bottom: 14px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+  }
+
+  .contatti-table td {
+    border-bottom: none;
+    padding: 2px 0;
+  }
+
+  .contatti-table td:first-child {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #888;
+    width: 100%;
+    white-space: normal;
+  }
+
+  .btn {
+    display: block;
+    text-align: center;
+    width: 100%;
+  }
+
+  footer {
+    margin-top: 40px;
+  }
+}

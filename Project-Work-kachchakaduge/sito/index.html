@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ristorante Da Marco</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <span class="logo">Da Marco</span>
+    <button class="nav-toggle" id="navToggle" aria-label="Apri menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul id="navMenu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="chi-siamo.html">Chi Siamo</a></li>
+      <li><a href="contatti.html">Contatti</a></li>
+      <li><a href="prenotazione.html">Prenota</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero">
+    <h1>Ristorante Da Marco</h1>
+    <p>Cucina italiana, Milano</p>
+    <a href="prenotazione.html">Prenota un tavolo</a>
+  </div>
+
+  <div class="section">
+    <h2>Benvenuti</h2>
+    <p>Da Marco è un ristorante a conduzione familiare. Cucina tradizionale italiana con ingredienti freschi. Aperto ogni sera dalle 19:00 alle 23:00.</p>
+  </div>
+
+  <footer>
+    <p>Ristorante Da Marco - Via Roma 12, Milano - 02 1234567</p>
+  </footer>
+  <script>
+    var btn = document.getElementById("navToggle");
+    var menu = document.getElementById("navMenu");
+    btn.addEventListener("click", function () {
+      var open = menu.classList.toggle("open");
+      btn.classList.toggle("open", open);
+      btn.setAttribute("aria-expanded", open);
+    });
+  </script>
+</body>
+</html>

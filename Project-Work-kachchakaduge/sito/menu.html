@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu — Da Marco</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <span class="logo">Da Marco</span>
+    <button class="nav-toggle" id="navToggle" aria-label="Apri menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul id="navMenu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="chi-siamo.html">Chi Siamo</a></li>
+      <li><a href="contatti.html">Contatti</a></li>
+      <li><a href="prenotazione.html">Prenota</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-header">
+    <h1>Menu</h1>
+  </div>
+
+  <div class="menu-grid">
+    <div>
+      <h3>Antipasti</h3>
+      <div class="voce"><span>Bruschette al pomodoro</span><span>8 €</span></div>
+      <div class="voce"><span>Tagliere di salumi</span><span>14 €</span></div>
+      <div class="voce"><span>Burrata con pomodorini</span><span>12 €</span></div>
+    </div>
+    <div>
+      <h3>Primi</h3>
+      <div class="voce"><span>Risotto allo zafferano</span><span>16 €</span></div>
+      <div class="voce"><span>Tagliatelle al ragù</span><span>15 €</span></div>
+      <div class="voce"><span>Penne all'arrabbiata</span><span>13 €</span></div>
+    </div>
+    <div>
+      <h3>Secondi</h3>
+      <div class="voce"><span>Filetto di manzo</span><span>26 €</span></div>
+      <div class="voce"><span>Branzino al forno</span><span>22 €</span></div>
+      <div class="voce"><span>Pollo alla cacciatora</span><span>18 €</span></div>
+    </div>
+    <div>
+      <h3>Dolci</h3>
+      <div class="voce"><span>Tiramisù</span><span>8 €</span></div>
+      <div class="voce"><span>Panna cotta</span><span>7 €</span></div>
+      <div class="voce"><span>Cannolo siciliano</span><span>7 €</span></div>
+    </div>
+  </div>
+
+  <footer>
+    <p>Ristorante Da Marco - Via Roma 12, Milano - 02 1234567</p>
+  </footer>
+  <script>
+    var btn = document.getElementById("navToggle");
+    var menu = document.getElementById("navMenu");
+    btn.addEventListener("click", function () {
+      var open = menu.classList.toggle("open");
+      btn.classList.toggle("open", open);
+      btn.setAttribute("aria-expanded", open);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contatti — Da Marco</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <span class="logo">Da Marco</span>
+    <button class="nav-toggle" id="navToggle" aria-label="Apri menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul id="navMenu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="chi-siamo.html">Chi Siamo</a></li>
+      <li><a href="contatti.html">Contatti</a></li>
+      <li><a href="prenotazione.html">Prenota</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-header">
+    <h1>Contatti</h1>
+  </div>
+
+  <div class="section">
+    <table class="contatti-table">
+      <tr><td>Indirizzo</td><td>Via Roma 12, 20121 Milano</td></tr>
+      <tr><td>Telefono</td><td>02 1234567</td></tr>
+      <tr><td>Email</td><td>info@ristorantedamarco.it</td></tr>
+      <tr><td>Orari</td><td>Ogni sera dalle 19:00 alle 23:00 (lunedì chiuso)</td></tr>
+    </table>
+  </div>
+
+  <footer>
+    <p>Ristorante Da Marco - Via Roma 12, Milano - 02 1234567</p>
+  </footer>
+  <script>
+    var btn = document.getElementById("navToggle");
+    var menu = document.getElementById("navMenu");
+    btn.addEventListener("click", function () {
+      var open = menu.classList.toggle("open");
+      btn.classList.toggle("open", open);
+      btn.setAttribute("aria-expanded", open);
+    });
+  </script>
+</body>
+</html>
